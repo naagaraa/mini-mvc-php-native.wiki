@@ -1,5 +1,5 @@
-### mini mvc php 
-project framework build from zero in indonesia language. writing in OOP, MVC, mix prosedural and also optimasize with package manager composer. from native code to a self-framework
+### mini mvc php native
+project self-framework native php writing used Object Oriented, MVC pattern and also and some package manager used composer. add some library for support fiture like env, miragtion, console, mailer 
 
 <br><br>
 
@@ -7,6 +7,7 @@ project framework build from zero in indonesia language. writing in OOP, MVC, mi
 * **Playlist project** [ Youtube ](https://www.youtube.com/playlist?list=PLK5_CL-hAKCf-H7snj3RlLVjrkJ7yql6o)
 * **Documentation** [ website ](http://docs.minimvcphp.nagara.my.id/)
 * **LICENCE** [ MIT ](https://github.com/naagaraa/mini-mvc-php-native/blob/master/LICENSE.MD)
+* **contribute**[ contribute ](https://github.com/naagaraa/mini-mvc-php-native/blob/master/CONTRIBUTING.md)
 
 <br><br>
 
@@ -19,12 +20,12 @@ project framework build from zero in indonesia language. writing in OOP, MVC, mi
 
 ### history
 
-* 2017 - 2018 = belajar di WPU dengan pak [ sandhika galih ](https://github.com/sandhikagalih) 
+* 2017 = belajar di WPU dengan pak [ sandhika galih ](https://github.com/sandhikagalih) 
 * 2018 = basiclly ini dibuat dari materi MVC PHP
-* 2018 - now = saya  [ miyuki nagara ](https://github.com/naagaraa)  hingga saat ini masih mencoba mengembangkannya check commit aktif
+* 2019 = mengembangkannya dan menambahkan library pendukung
 * 2021 = add install via composer
-* 2021 = add more fiture
 * 2021 = add documentation
+
 
 <br>
 
